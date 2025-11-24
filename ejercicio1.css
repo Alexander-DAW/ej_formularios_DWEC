@@ -8,3 +8,8 @@ span {
   margin-top: 2px;
   display: block;
 }
+
+#numOperacion {
+  display: inline;
+  margin: 0;
+}
